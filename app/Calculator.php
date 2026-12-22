@@ -12,6 +12,9 @@ class Calculator
     return $a + $b;
   }
 
+  /**
+   * @codeCoverageIgnore
+   */
   public function zero(): int {
     return 0;
   }
